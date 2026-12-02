@@ -1,4 +1,4 @@
-#186fb86ec2888208ac88763aa54feda8544ccbe685035bd78eb71e19b24b6202
+#f804652f3e5b1e8bba438bd9cd7aca4871c96b5945cf70ab4aed2ec57ba871f3
 #
 # DNS-over-HTTPS Providers
 # Compiled from curl/curl wiki
@@ -168,6 +168,8 @@ juuri.hagezi.org
 ctif.hagezi.org
 dns.haka.se
 hnsdoh.com
+dns.hostux.net
+dns.hostux.net
 dns.hostux.net
 dns.hostux.net
 doth.huque.com

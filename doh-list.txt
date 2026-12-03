@@ -1,4 +1,4 @@
-#f804652f3e5b1e8bba438bd9cd7aca4871c96b5945cf70ab4aed2ec57ba871f3
+#2bab0e840861eac58e800e2f6778befc3e28544df4dbe342c5811becebde50c8
 #
 # DNS-over-HTTPS Providers
 # Compiled from curl/curl wiki
@@ -11,6 +11,7 @@
 #	bazooki-infra.dev
 #	beatquantum.com
 #	cloudflare-dns.com
+#	dnsforge.de
 #	dnslow.me
 #	dnsdoh.art
 #	dns.pub
@@ -21,7 +22,6 @@
 #	doh.li
 #	dns.google
 #	8888.google
-#	hnsdoh.com
 #	ledns.eu
 #	loadlow.me
 #	masters-of-cloud.de
@@ -30,9 +30,11 @@
 #	v.recipes
 #	v.recipes
 #	v.recipes
-#	v0dka.ru
 #	wikimedia-dns.org
 #	zdn.ro
+#	dyne.org
+#	github.com
+#	rethinkdns.com
 #
 
 per.adfilter.net
@@ -46,6 +48,7 @@ dns.aa.net.uk
 doh.angry.im
 dns.anon.no
 dns.applewebkit.dev
+dns.aquilenet.fr
 nsec.arnor.org
 dns.asterimoon.com
 dns.a47.me
@@ -54,7 +57,6 @@ beatquantum.com
 dns.belnet.be
 dns.bmwhocking.com
 dns.bitservices.io
-dns.blokada.org
 rfree1.blue-shield.at
 rfree2.blue-shield.at
 dns.brembeck.cloud
@@ -127,6 +129,9 @@ uk01.dns4me.net
 nz01.dns4me.net
 ie01.dns4me.net
 de01.dns4me.net
+dnsforge.de
+clean.dnsforge.de
+hard.dnsforge.de
 dns.dnshome.de
 dnslow.me
 japan.dnsovertor.cc
@@ -160,6 +165,7 @@ dns.gamban.com
 dns.google
 dns64.dns.google
 8888.google
+8.8.8.8
 dns.guard.io
 secure.hafnova.com
 root.hagezi.org
@@ -167,7 +173,6 @@ wurzn.hagezi.org
 juuri.hagezi.org
 ctif.hagezi.org
 dns.haka.se
-hnsdoh.com
 dns.hostux.net
 dns.hostux.net
 dns.hostux.net
@@ -197,13 +202,11 @@ masters-of-cloud.de
 dns.mateo.ovh
 dns.mayx.eu.org
 adguard.meddy94.de
-dns.mh4ckt3mh4ckt1c4s.xyz
-addns1.m-it.ro
 doh.mmmalia.com
-freedom.mydns.network
 paranoia.mydns.network
 adblock.mydns.network
 family.mydns.network
+freedom.mydns.network
 dns.mzjtechnology.com
 ae-fuj-w-p-1.nashkan.net
 ae-fuj-w-p-2.nashkan.net
@@ -213,9 +216,6 @@ gb-lon-w-p-2.nashkan.net
 ro-buc-w-p-1.nashkan.net
 sg-w-p-1.nashkan.net
 us-chi-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-p-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
 dns.neeb.it
 dns.nextdns.io
@@ -224,6 +224,7 @@ doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
 doh.niyawe.de
 dns.njal.la
 dns.novg.net
+ibuki.cgnat.net
 dns.omada.cafe
 ada.openbld.net
 ag.apollohct.com
@@ -234,11 +235,12 @@ kronos.plan9-dns.com
 helios.plan9-dns.com
 privacy.plumedns.com
 dns.practicallyunhackable.com
+doh.seby.io
 dns.quad9.net
 dns9.quad9.net
-dns10.quad9.net
 dns11.quad9.net
 dns12.quad9.net
+dns10.quad9.net
 dns.quiet.rocks
 dog.dns.qwer.pw
 tiger.dns.qwer.pw
@@ -255,7 +257,6 @@ adguard.shoupperuser.com
 dns.silen.org
 dns.simplylinux.ch
 dns.skrep.eu
-dns.sktr.com.tr
 dns.slinkyman.net
 dns.smartguard.io
 dns.startupstack.tech
@@ -268,19 +269,21 @@ dns.tipsy.coffee
 dns.tls-data.de
 doh.tiar.app
 anycast.uncensoreddns.org
+xyz01-srv.unrulycitizen.com
 dns.unx.io
 adfree.usableprivacy.net
 v.recipes
 v.recipes
 v.recipes
 dns.vaioswolke.xyz
-v0dka.ru
 abel.waringer-atg.de
 wikimedia-dns.org
 dns.w3ctag.org
-dns.yunzheng.space
 filter.dns.yunzheng.space
+dns.yunzheng.space
 zdn.ro
 ns2.4netguides.org
-ibuki.cgnat.net
-doh.seby.io
+dyne.org
+github.com
+imaal.byu.edu
+rethinkdns.com

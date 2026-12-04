@@ -1,4 +1,4 @@
-#2bab0e840861eac58e800e2f6778befc3e28544df4dbe342c5811becebde50c8
+#ffbae77a31c2f5f07637ee91006210cde9d3f65e38255a153c8e994d322dc917
 #
 # DNS-over-HTTPS Providers
 # Compiled from curl/curl wiki
@@ -16,7 +16,10 @@
 #	dnsdoh.art
 #	dns.pub
 #	doh.beauty
+#	doh.best
 #	doh.buzz
+#	doh.haus
+#	doh.lv
 #	dukun.de
 #	xn--durhre-yxa.de
 #	doh.li
@@ -103,6 +106,7 @@ freedns.controld.com
 freedns.controld.com
 freedns.controld.com
 freedns.controld.com
+dns.conversoempire.tech
 dns.cynthialabs.net
 odvr.nic.cz
 dns.datenquark.de
@@ -140,7 +144,10 @@ seoul.dnsovertor.cc
 dnsdoh.art
 dns.pub
 doh.beauty
+doh.best
 doh.buzz
+doh.haus
+doh.lv
 doh.domreg.lt
 agh.dshubham.xyz
 dukun.de

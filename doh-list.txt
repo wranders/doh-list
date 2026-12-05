@@ -1,4 +1,4 @@
-#ffbae77a31c2f5f07637ee91006210cde9d3f65e38255a153c8e994d322dc917
+#6a6b828235ea378922407eab1cc1c418456c074162d2bcc32898ea4bde1619e9
 #
 # DNS-over-HTTPS Providers
 # Compiled from curl/curl wiki
@@ -52,6 +52,7 @@ doh.angry.im
 dns.anon.no
 dns.applewebkit.dev
 dns.aquilenet.fr
+dnsnl.alekberg.net
 nsec.arnor.org
 dns.asterimoon.com
 dns.a47.me
@@ -59,6 +60,7 @@ bazooki-infra.dev
 beatquantum.com
 dns.belnet.be
 dns.bmwhocking.com
+dns.bezmezhau.com
 dns.bitservices.io
 rfree1.blue-shield.at
 rfree2.blue-shield.at
@@ -107,6 +109,8 @@ freedns.controld.com
 freedns.controld.com
 freedns.controld.com
 dns.conversoempire.tech
+dns.cooldns.one
+us.dns.cooldns.one
 dns.cynthialabs.net
 odvr.nic.cz
 dns.datenquark.de
@@ -149,6 +153,8 @@ doh.buzz
 doh.haus
 doh.lv
 doh.domreg.lt
+open.dns.dremaxx.com
+family.dns.dremaxx.com
 agh.dshubham.xyz
 dukun.de
 xn--durhre-yxa.de
@@ -159,6 +165,7 @@ dns.elemental.software
 dns.envs.net
 dns.faked.org
 dnsvps.familiamv.net
+dns.fancyorg.at
 dns.farshidhakimy.de
 ns0.fdn.fr
 ns1.fdn.fr
@@ -275,6 +282,7 @@ dns.telekom.de
 dns.tipsy.coffee
 dns.tls-data.de
 doh.tiar.app
+dns.theazizi.ir
 anycast.uncensoreddns.org
 xyz01-srv.unrulycitizen.com
 dns.unx.io

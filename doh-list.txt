@@ -1,45 +1,40 @@
-#6a6b828235ea378922407eab1cc1c418456c074162d2bcc32898ea4bde1619e9
+#(should_run)
+#(should_run)
 #
 # DNS-over-HTTPS Providers
 # Compiled from curl/curl wiki
+# Problem domains identified using the Public Suffix List
 #
 # POTENTIAL PROBLEM DOMAINS:
-#   !!! These DoT resolvers are at a base url, so blocking these providers
-#   !!! may block regular web access to these services.
+#   !!! These DoH resolvers are at the root of their domain, so blocking
+#   !!! these providers may block regular web access to these services.
+#   adfreedns.top
+#   bazooki-infra.dev
+#   beatquantum.com
+#   cloudflare-dns.com
+#   dnsforge.de
+#   dnslow.me
+#   dnsdoh.art
+#   dns.pub
+#   doh.beauty
+#   doh.best
+#   doh.buzz
+#   doh.haus
+#   doh.lv
+#   dukun.de
+#   xn--durhre-yxa.de
+#   doh.li
+#   dns.google
+#   8888.google
+#   ledns.eu
+#   loadlow.me
+#   masters-of-cloud.de
+#   regiopolis.cloud
+#   safeservedns.com
+#   v.recipes
+#   wikimedia-dns.org
+#   zdn.ro
 #
-#	adfreedns.top
-#	bazooki-infra.dev
-#	beatquantum.com
-#	cloudflare-dns.com
-#	dnsforge.de
-#	dnslow.me
-#	dnsdoh.art
-#	dns.pub
-#	doh.beauty
-#	doh.best
-#	doh.buzz
-#	doh.haus
-#	doh.lv
-#	dukun.de
-#	xn--durhre-yxa.de
-#	doh.li
-#	dns.google
-#	8888.google
-#	ledns.eu
-#	loadlow.me
-#	masters-of-cloud.de
-#	regiopolis.cloud
-#	safeservedns.com
-#	v.recipes
-#	v.recipes
-#	v.recipes
-#	wikimedia-dns.org
-#	zdn.ro
-#	dyne.org
-#	github.com
-#	rethinkdns.com
-#
-
 per.adfilter.net
 adl.adfilter.net
 adfreedns.top
@@ -79,34 +74,12 @@ doh.opendns.com
 doh.familyshield.opendns.com
 doh.umbrella.com
 doh.cleanbrowsing.org
-doh.cleanbrowsing.org
-doh.cleanbrowsing.org
 dns1.techniverse.net
 cloudflare-dns.com
 mozilla.cloudflare-dns.com
 security.cloudflare-dns.com
 family.cloudflare-dns.com
 dns64.cloudflare-dns.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
-freedns.controld.com
 freedns.controld.com
 dns.conversoempire.tech
 dns.cooldns.one
@@ -179,7 +152,6 @@ dns.gamban.com
 dns.google
 dns64.dns.google
 8888.google
-8.8.8.8
 dns.guard.io
 secure.hafnova.com
 root.hagezi.org
@@ -187,9 +159,6 @@ wurzn.hagezi.org
 juuri.hagezi.org
 ctif.hagezi.org
 dns.haka.se
-dns.hostux.net
-dns.hostux.net
-dns.hostux.net
 dns.hostux.net
 doth.huque.com
 dns1.in-berlin.de
@@ -205,7 +174,6 @@ adblock.krctech.dev
 doh.lacontrevoie.fr
 ledns.eu
 dns.liberador.net
-doh.libredns.gr
 doh.libredns.gr
 loadlow.me
 dns.lobbygod.com
@@ -263,7 +231,6 @@ regiopolis.cloud
 dnspub.restena.lu
 dns.retakecs.com
 sky.rethinkdns.com
-sky.rethinkdns.com
 dns.rbn.gr
 dns.roedel.cloud
 safeservedns.com
@@ -288,8 +255,6 @@ xyz01-srv.unrulycitizen.com
 dns.unx.io
 adfree.usableprivacy.net
 v.recipes
-v.recipes
-v.recipes
 dns.vaioswolke.xyz
 abel.waringer-atg.de
 wikimedia-dns.org
@@ -298,7 +263,3 @@ filter.dns.yunzheng.space
 dns.yunzheng.space
 zdn.ro
 ns2.4netguides.org
-dyne.org
-github.com
-imaal.byu.edu
-rethinkdns.com

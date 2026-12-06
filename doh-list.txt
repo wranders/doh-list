@@ -1,5 +1,5 @@
-#(should_run)
-#(should_run)
+#6a6b828235ea378922407eab1cc1c418456c074162d2bcc32898ea4bde1619e9
+#2cdbffb9b19f1839aee821fda8762d00aae96184158ccbc0609bb73a4efdf531
 #
 # DNS-over-HTTPS Providers
 # Compiled from curl/curl wiki

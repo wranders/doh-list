@@ -1,5 +1,5 @@
-#6a6b828235ea378922407eab1cc1c418456c074162d2bcc32898ea4bde1619e9
-#fed4bbcb654c5f94a5c5809dc0114680e149efdb4f6feebf4ef1cf7490f9bb6d
+#b2d3229facd0263b287abd65bc2b84d7e9825905485b76cc9d2b6800762db196
+#4d0a367574d89792bf8f3ec4b6b7cc5676fb8f4af21e796bb391a00bcbcdc503
 #
 # DNS-over-HTTPS Providers
 # Compiled from curl/curl wiki
@@ -193,17 +193,14 @@ dns.mzjtechnology.com
 ae-fuj-w-p-1.nashkan.net
 ae-fuj-w-p-2.nashkan.net
 ae-fuj-w-p-3.nashkan.net
-au-syd-w-f-1.nashkan.net
 gb-lon-w-p-2.nashkan.net
 ro-buc-w-p-1.nashkan.net
 sg-w-p-1.nashkan.net
-us-chi-w-p-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
 dns.neeb.it
 dns.nextdns.io
 dns.nick-slowinski.de
 doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
-doh.niyawe.de
 dns.njal.la
 dns.novg.net
 ibuki.cgnat.net

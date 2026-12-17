@@ -1,5 +1,5 @@
 #32a2165d74ee9a5b6fa05793faa5606373fb78899a8f0c74bc9a792814f9468d
-#8d3f2e012bb922778bcdfe833ea2b7e3590ebf7d787587c798eda1cbe6421d2e
+#8fbacf569307c10b03a6e0a751722f853e88522af788ae9052b26e02ef7af0c2
 #
 # DNS-over-HTTPS Providers
 # Compiled from curl/curl wiki

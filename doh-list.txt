@@ -1,5 +1,5 @@
-#5eb962528b0403d0b7621b720c52e3174adec1252e00a6233da28ef3612f95e3
-#c9a9817dacf6d7c9b1a7032a506028a5c075b73b9a6800a3bf88ef09aa5301ef
+#dfb201b11d3632b2e13e8cc196f2ee33ebe97a879aa247a184281f37be584489
+#6559464034e230f4a5ebf1b26de3002517c73a4b2997f579db855e1634737dd2
 #
 # DNS-over-HTTPS Providers
 # Compiled from curl/curl wiki
@@ -1033,7 +1033,6 @@ pooblet.co.za
 dns.porteii.com
 dns2.porteii.com
 adguard.ppppparas.top
-dns.practicallyunhackable.com
 dns.prajwolbikramadhikari.com.np
 las-vegas.privacy-dns.pw
 luxembourg.privacy-dns.pw

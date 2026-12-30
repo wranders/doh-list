@@ -1,4 +1,4 @@
-#dfb201b11d3632b2e13e8cc196f2ee33ebe97a879aa247a184281f37be584489
+#a45b32557056ca3a404e58f07a6ed2b6b9eeb2309f69faee1c900533e9dc86f0
 #7ecd6f01abce58910eafb7c4c6995ef2110c2bb1c492e25744cc0c9f4546d041
 #
 # DNS-over-HTTPS Providers
@@ -939,7 +939,7 @@ dns1.nhgnet.de
 dns2.nhgnet.de
 doh.nic.lv
 dns.nick-slowinski.de
-doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr
+dns.nicolas-dorriere.fr
 dns.nieto.app
 dnx.niko-sem.com
 dns.ningkelle.id

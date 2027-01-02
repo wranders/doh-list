@@ -1,4 +1,4 @@
-#a45b32557056ca3a404e58f07a6ed2b6b9eeb2309f69faee1c900533e9dc86f0
+#58bd8742584bd3bcd427ca481b78091f8899d186917f77369867d4cdf79d791b
 #7ecd6f01abce58910eafb7c4c6995ef2110c2bb1c492e25744cc0c9f4546d041
 #
 # DNS-over-HTTPS Providers
@@ -1077,6 +1077,7 @@ adguard.raynathus.com.br
 azure.razor1911.xyz
 adguard.rdekuyper.nl
 1.rdnls.ru
+dns.reaslity.com
 dns.redhosting.com.ar
 dns.redvau.lt
 cdn.refined.pro
